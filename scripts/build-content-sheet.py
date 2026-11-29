@@ -43,6 +43,8 @@ PAGES = {
     "17-ministry-one-sound": ("Ministry: One Sound", "The One Sound (sound and media team) page."),
     "18-ministry-one-accord": ("Ministry: One Accord", "The One Accord (worship team) page."),
     "21-ministry-dance": ("Ministry: Worship In The Spirit Dance Ministry", "The Worship In The Spirit Dance Ministry page."),
+    "22-ministry-sons-daughters": ("Ministry: Sons and Daughters of Glory", "Not on the website yet. Fill this in, and tell Dani, when you want this ministry to have its own page."),
+    "23-ministry-carriers": ("Ministry: Carriers of Glory", "Not on the website yet. Fill this in, and tell Dani, when you want this ministry to have its own page."),
     "19-event-page": ("Event page", "Every event has its own page. This section holds the words that are the same on every event page. The event's name, day, and time come from the \u201cEvery page\u201d section. The picture shows the Worship Service page."),
     "20-give-online": ("Give Online (giving form)", "The online giving form. Tell us if the list of funds or the how-often choices should change."),
 }
@@ -162,8 +164,10 @@ for slug, (title, purpose) in PAGES.items():
     doc.add_paragraph().add_run().add_break(WD_BREAK.PAGE)
     doc.add_heading(title, level=2)
     doc.add_paragraph(purpose)
-    add_picture(doc, slug, title.split(" (")[0])
-    found = site[slug]
+    # Sections without a page yet (hidden ministries) have no picture; their rows come from the seed.
+    if (ROOT / "content/page-pictures" / f"{slug}.png").exists() and slug in site:
+        add_picture(doc, slug, title.split(" (")[0])
+    found = site.get(slug) or list(seed[slug].values())
     rows = [dict(seed[slug][r["n"]], now=seed[slug][r["n"]]["now"].strip()) for r in found]
     words = [r for r in rows if r["kind"] == "text"]
     photos = [r for r in rows if r["kind"] == "photo"]

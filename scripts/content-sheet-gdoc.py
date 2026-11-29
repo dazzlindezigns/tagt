@@ -84,7 +84,7 @@ def section_requests(slug, q, sha):
                      "objectSize": {"width": {"magnitude": 468, "unit": "PT"}, "height": {"magnitude": round(468 * h / w, 1), "unit": "PT"}}}})
         reqs.append({"insertText": {"location": {"index": q + 1}, "text": "\n"}})
         q += 2
-    rows = [dict(seed[slug][r["n"]], now=seed[slug][r["n"]]["now"].strip()) for r in site[slug]]
+    rows = [dict(seed[slug][r["n"]], now=seed[slug][r["n"]]["now"].strip()) for r in (site.get(slug) or list(seed[slug].values()))]
     words = [r for r in rows if r["kind"] == "text"]
     photos = [r for r in rows if r["kind"] == "photo"]
     # Headings are styled after their table goes in: inserting a table resets the paragraph before it.

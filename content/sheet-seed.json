@@ -1660,5 +1660,113 @@
     "kind": "text"
    }
   ]
+ },
+ {
+  "slug": "22-ministry-sons-daughters",
+  "title": "Ministry: Sons and Daughters of Glory",
+  "rows": [
+   {
+    "n": 1,
+    "label": "Ministry name",
+    "now": "Sons and Daughters of Glory",
+    "kind": "text"
+   },
+   {
+    "n": 2,
+    "label": "Short line under the name",
+    "now": "[Needs your words] (one short line)",
+    "kind": "text"
+   },
+   {
+    "n": 3,
+    "label": "When it meets",
+    "now": "[Needs your words] (day and time)",
+    "kind": "text"
+   },
+   {
+    "n": 4,
+    "label": "Who leads it",
+    "now": "[Needs your words] (leader names)",
+    "kind": "text"
+   },
+   {
+    "n": 5,
+    "label": "Full description",
+    "now": "[Needs your words] (what this ministry is and who it is for)",
+    "kind": "text"
+   },
+   {
+    "n": 6,
+    "label": "Big picture at the top of the page",
+    "now": "Sons and Daughters of Glory together",
+    "kind": "photo"
+   },
+   {
+    "n": 7,
+    "label": "Heading above the sign-up form",
+    "now": "Get Involved",
+    "kind": "text"
+   },
+   {
+    "n": 8,
+    "label": "Form button",
+    "now": "Send",
+    "kind": "text"
+   }
+  ]
+ },
+ {
+  "slug": "23-ministry-carriers",
+  "title": "Ministry: Carriers of Glory",
+  "rows": [
+   {
+    "n": 1,
+    "label": "Ministry name",
+    "now": "Carriers of Glory",
+    "kind": "text"
+   },
+   {
+    "n": 2,
+    "label": "Short line under the name",
+    "now": "[Needs your words] (one short line)",
+    "kind": "text"
+   },
+   {
+    "n": 3,
+    "label": "When it meets",
+    "now": "[Needs your words] (day and time)",
+    "kind": "text"
+   },
+   {
+    "n": 4,
+    "label": "Who leads it",
+    "now": "[Needs your words] (leader names)",
+    "kind": "text"
+   },
+   {
+    "n": 5,
+    "label": "Full description",
+    "now": "[Needs your words] (what this ministry is and who it is for)",
+    "kind": "text"
+   },
+   {
+    "n": 6,
+    "label": "Big picture at the top of the page",
+    "now": "Carriers of Glory together",
+    "kind": "photo"
+   },
+   {
+    "n": 7,
+    "label": "Heading above the sign-up form",
+    "now": "Get Involved",
+    "kind": "text"
+   },
+   {
+    "n": 8,
+    "label": "Form button",
+    "now": "Send",
+    "kind": "text"
+   }
+  ]
  }
 ]
