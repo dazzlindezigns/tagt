@@ -32,7 +32,7 @@ export default function Visit() {
 
       <section className="mx-auto max-w-site px-gutter py-14">
         <div className="grid overflow-hidden rounded-2xl border border-cream-line bg-cream-card shadow-card md:grid-cols-[1.2fr_1fr]">
-          <Photo page={P} n={7} className="min-h-[240px] w-full" />
+          <Photo page={P} n={7} className="min-h-[300px] w-full" sizes="(min-width: 768px) 55vw, 100vw" />
           <div className="flex flex-col gap-4 p-7 md:p-9">
             <T page={P} n={8} as="h2" className="h-section" />
             <p className="flex items-start gap-3 font-medium text-purple-800">

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { ElementType, ReactNode } from "react";
 import { isMissing, row, type PageSlug } from "@/lib/content";
 
@@ -44,11 +45,32 @@ export function T({ page, n, as: Tag = "span", className, children, ...rest }: T
 }
 
 /**
- * A photo spot. Until real TAGT photos are uploaded, it shows the purple striped
- * placeholder the team sheet describes, labeled with what belongs there.
+ * A photo spot. Shows the team's photo once one is set in the sheet (row.file); until then,
+ * the purple striped placeholder the team sheet describes, labeled with what belongs there.
  */
-export function Photo({ page, n, className = "", fade }: { page: PageSlug; n: number; className?: string; fade?: "left" }) {
+export function Photo({
+  page,
+  n,
+  className = "",
+  fade,
+  sizes = "(min-width: 768px) 50vw, 100vw",
+  priority,
+}: {
+  page: PageSlug;
+  n: number;
+  className?: string;
+  fade?: "left";
+  sizes?: string;
+  priority?: boolean;
+}) {
   const r = row(page, n);
+  if (r.file) {
+    return (
+      <div {...attrs(page, n)} className={`relative overflow-hidden bg-purple-950 ${fade === "left" ? "photo-fade-left" : ""} ${className}`}>
+        <Image src={r.file} alt={r.alt ?? r.now} fill sizes={sizes} priority={priority} className="object-cover" />
+      </div>
+    );
+  }
   return (
     <div
       {...attrs(page, n)}

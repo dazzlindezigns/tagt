@@ -462,8 +462,11 @@
    {
     "n": 7,
     "label": "Photo of the building",
-    "now": "Front of the building and entrance",
-    "kind": "photo"
+    "now": "TAGT Sanctuary (the cross, banners, and communion table)",
+    "kind": "photo",
+    "file": "/images/tagt-sanctuary.jpg",
+    "alt": "The sanctuary at The Abiding Glory Tabernacle: a wooden cross draped in purple and gold between banners reading El-Elyon and El-Shaddai, with a communion table inscribed \"In Remembrance of Me.\"",
+    "source": "TAGT Photos folder: TAGT Sanctuary.png"
    },
    {
     "n": 8,

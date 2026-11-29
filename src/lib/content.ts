@@ -8,7 +8,16 @@ import seed from "@content/sheet-seed.json";
 /** A content-sheet section key, e.g. "3-visit-us". */
 export type PageSlug = string;
 
-export type SheetRow = { n: number; label: string; now: string; kind: "text" | "photo" };
+export type SheetRow = {
+  n: number;
+  label: string;
+  now: string;
+  kind: "text" | "photo";
+  /** Photo spots only: the uploaded photo (in /public) and its description for screen readers. */
+  file?: string;
+  alt?: string;
+  source?: string;
+};
 type SheetPage = { slug: string; title: string; rows: SheetRow[] };
 
 const pages = new Map<string, Map<number, SheetRow>>(
