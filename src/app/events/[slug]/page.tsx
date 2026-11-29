@@ -2,15 +2,18 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { T } from "@/components/Sheet";
-import { Eyebrow } from "@/components/Hero";
+import { Hero, Eyebrow } from "@/components/Hero";
 import { ButtonLink } from "@/components/Button";
 import { Icon } from "@/components/Icons";
+import { IconCard } from "@/components/IconCard";
+import { PlanVisitBand } from "@/components/PlanVisitBand";
 import { text } from "@/lib/content";
 import { SERVICES, findService, nextDates } from "@/lib/services";
-import { address, mapsLink } from "@/lib/site";
+import { address, mapsEmbed, mapsLink } from "@/lib/site";
 
 const P = "19-event-page";
 const E = "0-every-page";
+const V = "3-visit-us";
 export const revalidate = 3600;
 
 export function generateStaticParams() {
@@ -22,8 +25,10 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return s ? { title: text(E, s.rows.name), description: text(E, s.rows.line) } : {};
 }
 
-function fmt(iso: string) {
-  return new Date(iso + "T12:00:00Z").toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", timeZone: "UTC" });
+function parts(iso: string) {
+  const d = new Date(iso + "T12:00:00Z");
+  const f = (o: Intl.DateTimeFormatOptions) => d.toLocaleDateString("en-US", { ...o, timeZone: "UTC" });
+  return { mon: f({ month: "short" }).toUpperCase(), day: d.getUTCDate(), weekday: f({ weekday: "long" }) };
 }
 
 export default async function EventPage({ params }: { params: Promise<{ slug: string }> }) {
@@ -33,61 +38,95 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
   const a = address();
   return (
     <>
-      <section className="bg-gradient-to-br from-purple-950 via-purple-950 to-purple-800 text-white">
-        <div className="mx-auto flex max-w-site flex-col gap-4 px-gutter py-14 md:py-20">
-          <Link href="/events" className="inline-flex items-center gap-1.5 self-start text-sm font-semibold text-gold-light hover:underline">
-            <Icon name="chevL" className="h-4 w-4" /> <T page={P} n={1} />
-          </Link>
-          <Eyebrow light>{text(E, s.rows.day)}</Eyebrow>
-          <h1 className="h-display">{text(E, s.rows.name)}</h1>
-          <p className="font-serif text-2xl text-gold-light">{text(E, s.rows.time)}</p>
-          <p className="max-w-[50ch] text-lg text-white/85">{text(E, s.rows.line)}</p>
-          <ButtonLink href={`/events/${s.slug}/calendar.ics`} className="mt-2 self-start" arrow={false}>
+      <Hero photo={{ page: "6-events", n: 4 }} tall>
+        <Link href="/events" className="inline-flex items-center gap-1.5 self-start text-sm font-semibold text-gold-light hover:underline">
+          <Icon name="chevL" className="h-4 w-4" /> <T page={P} n={1} />
+        </Link>
+        <Eyebrow light>{text(E, s.rows.day)}</Eyebrow>
+        <h1 className="h-display">{text(E, s.rows.name)}</h1>
+        <p className="inline-flex items-center gap-3 self-start rounded-full border border-white/20 bg-white/10 px-5 py-2 font-serif text-2xl text-gold-light backdrop-blur">
+          {text(E, s.rows.time)}
+        </p>
+        <p className="max-w-[50ch] text-lg text-white/85">{text(E, s.rows.line)}</p>
+        <div className="mt-2 flex flex-wrap gap-3">
+          <ButtonLink href={`/events/${s.slug}/calendar.ics`} arrow={false}>
             <Icon name="book" className="h-4 w-4" /> <T page={P} n={3} />
           </ButtonLink>
+          <ButtonLink href={mapsLink()} external variant="outline-light">
+            {text(P, 5)}
+          </ButtonLink>
+        </div>
+      </Hero>
+
+      <section className="mx-auto max-w-site px-gutter py-16 md:py-20">
+        <T page={P} n={2} as="h2" className="h-section mb-8" />
+        {dates.length ? (
+          <ul className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
+            {dates.map((d, i) => {
+              const p = parts(d.date);
+              return (
+                <li
+                  key={d.id}
+                  className={`flex flex-col items-center gap-1 rounded-2xl border px-3 py-6 text-center shadow-card ${
+                    i === 0 ? "border-purple-800 bg-purple-800 text-white" : "border-cream-line bg-cream-card"
+                  }`}
+                >
+                  <span className={`text-xs font-bold tracking-[0.14em] ${i === 0 ? "text-gold-light" : "text-gold-ink"}`}>{p.mon}</span>
+                  <span className={`font-serif text-4xl font-semibold leading-none tabular-nums ${i === 0 ? "text-white" : "text-purple-800"}`}>{p.day}</span>
+                  <span className={`mt-1 text-sm ${i === 0 ? "text-white/80" : "text-sub"}`}>{p.weekday}</span>
+                  <span className={`text-sm font-semibold tabular-nums ${i === 0 ? "text-white" : "text-purple-800"}`}>{d.time}</span>
+                </li>
+              );
+            })}
+          </ul>
+        ) : (
+          <T page={P} n={8} as="p" className="text-sub" />
+        )}
+        {dates.length > 0 && <T page={P} n={8} className="hidden" data-sheet-hidden="when-no-dates" />}
+      </section>
+
+      <section className="px-gutter pb-16 md:pb-20">
+        <div className="mx-auto grid max-w-site overflow-hidden rounded-3xl border border-cream-line bg-cream-card shadow-card md:grid-cols-[1fr_1.3fr]">
+          <div className="flex flex-col justify-center gap-4 p-8 md:p-10">
+            <T page={P} n={4} as="h2" className="h-section" />
+            <p className="flex items-start gap-3 text-lg text-purple-800">
+              <Icon name="pin" className="mt-1 h-6 w-6 shrink-0" />
+              <span>
+                {text(E, 23)}
+                <br />
+                {a.street}
+                <br />
+                {a.cityLine}
+              </span>
+            </p>
+            {text(V, 5) && <p className="text-sm leading-relaxed text-sub">{text(V, 5)}</p>}
+            <ButtonLink href={mapsLink()} external variant="purple" className="self-start">
+              <T page={P} n={5} />
+            </ButtonLink>
+          </div>
+          <iframe title={`Map: ${a.oneLine}`} src={mapsEmbed()} loading="lazy" referrerPolicy="no-referrer-when-downgrade" className="h-72 w-full md:h-full md:min-h-[340px]" />
         </div>
       </section>
 
-      <section className="mx-auto grid max-w-site gap-10 px-gutter py-14 md:grid-cols-2">
-        <div className="flex min-w-0 flex-col gap-4">
-          <T page={P} n={2} as="h2" className="h-section" />
-          {dates.length ? (
-            <ul className="flex flex-col divide-y divide-cream-line rounded-2xl border border-cream-line bg-cream-card">
-              {dates.map((d) => (
-                <li key={d.id} className="flex items-center justify-between gap-4 px-5 py-4">
-                  <span className="font-medium text-purple-800">{fmt(d.date)}</span>
-                  <span className="text-sub tabular-nums">{d.time}</span>
-                </li>
-              ))}
-            </ul>
-          ) : (
-            <T page={P} n={8} as="p" className="text-sub" />
-          )}
-          {dates.length > 0 && <T page={P} n={8} className="hidden" data-sheet-hidden="when-no-dates" />}
-        </div>
-        <div className="flex min-w-0 flex-col gap-4">
-          <T page={P} n={4} as="h2" className="h-section" />
-          <p className="flex items-start gap-3 text-lg text-purple-800">
-            <Icon name="pin" className="mt-1 h-6 w-6 shrink-0" />
-            <span>
-              {text(E, 23)}
-              <br />
-              {a.street}
-              <br />
-              {a.cityLine}
-            </span>
-          </p>
-          <ButtonLink href={mapsLink()} external variant="purple" className="self-start">
-            <T page={P} n={5} />
-          </ButtonLink>
+      <section className="bg-purple-100/50">
+        <div className="mx-auto max-w-site px-gutter py-16">
+          <Eyebrow className="mb-6 text-center">{text(V, 11)}</Eyebrow>
+          <div className="grid gap-4 sm:grid-cols-2 md:grid-cols-4">
+            <IconCard page={V} title={12} body={13} icon="smile" />
+            <IconCard page={V} title={14} body={15} icon="music" />
+            <IconCard page={V} title={16} body={17} icon="book" />
+            <IconCard page={V} title={18} body={19} icon="heart" />
+          </div>
         </div>
       </section>
 
       {/* Sign-up form: shown on events that need sign-ups, once events are published from the admin. */}
-      <div className="mx-auto max-w-site px-gutter pb-14">
+      <div className="mx-auto max-w-site px-gutter">
         <T page={P} n={6} className="hidden" data-sheet-hidden="signup-events-only" />
         <T page={P} n={7} className="hidden" data-sheet-hidden="signup-events-only" />
       </div>
+
+      <PlanVisitBand />
     </>
   );
 }
