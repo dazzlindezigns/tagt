@@ -108,7 +108,7 @@
    {
     "n": 18,
     "label": "Service 2: short line",
-    "now": "The Word taught with power \u2014 children taught at their level.",
+    "now": "The Word taught with power, signs, wonders, and miracles \u2014 children taught at their level.",
     "kind": "text"
    },
    {
@@ -156,13 +156,13 @@
    {
     "n": 26,
     "label": "Footer: church email",
-    "now": "[Needs your words]",
+    "now": "info@tagtministry.org",
     "kind": "text"
    },
    {
     "n": 27,
     "label": "Footer: church phone",
-    "now": "[Needs your words]",
+    "now": "512-710-7036",
     "kind": "text"
    },
    {
@@ -174,7 +174,7 @@
    {
     "n": 29,
     "label": "Footer: YouTube link",
-    "now": "[Needs your words]",
+    "now": "https://www.youtube.com/@tagtministry",
     "kind": "text"
    },
    {
@@ -232,13 +232,13 @@
    {
     "n": 2,
     "label": "Big headline",
-    "now": "Come Worship With Us in Austin!",
+    "now": "Come Worship With Us And Experience The Glory of God!",
     "kind": "text"
    },
    {
     "n": 3,
     "label": "Text under the headline",
-    "now": "You'll be greeted like family. Our services open with prayer and worship, and the Word is taught with power.",
+    "now": "You will be greeted like family, and welcomed with love. Our services open with prayer and worship, and the Word is taught with power.",
     "kind": "text"
    },
    {
@@ -286,7 +286,7 @@
    {
     "n": 11,
     "label": "Giving message",
-    "now": "Your giving helps us reach the lost for Jesus Christ and train up disciples in the demonstration of the Spirit and power.",
+    "now": "Your giving helps us reach the lost for Jesus Christ, train up disciples in the demonstration of the Spirit and power and impact the community.",
     "kind": "text"
    },
    {
@@ -356,7 +356,7 @@
    {
     "n": 7,
     "label": "Paragraph",
-    "now": "The Abiding Glory Tabernacle is a family of believers passionate about God's presence, His Word, and people. We exist to reveal God's glory through the truth of the Word, training disciples, and walking in the Spirit and in power for the advancement of His Kingdom.",
+    "now": "The Abiding Glory Tabernacle is a family of believers passionate about God's presence, His Word, and people. We exist to reveal God's glory through the truth of the Word and train up disciples who will operate in the demonstration of the Spirit and power to reach the lost for Jesus Christ.",
     "kind": "text"
    },
    {
@@ -392,7 +392,7 @@
    {
     "n": 13,
     "label": "Box words: Our Mission",
-    "now": "Training disciples, walking in the Spirit and in power.",
+    "now": "Train up disciples who will operate in the demonstration of the Spirit and power to reach the lost for Jesus Christ.",
     "kind": "text"
    },
    {
@@ -404,7 +404,7 @@
    {
     "n": 15,
     "label": "Box words: Our Heart",
-    "now": "A place for real people, real faith, real impact.",
+    "now": "Love people and seek the face and heart of God in prayer.",
     "kind": "text"
    },
    {
@@ -438,19 +438,19 @@
    {
     "n": 3,
     "label": "First paragraph",
-    "now": "You'll be greeted like family. Our services open with prayer and worship, and the Word is taught with power. Children are welcome and are taught the Word at their level. We'd love to meet you and fellowship with you in person!",
+    "now": "You will be greeted like family, and welcomed with love. Our services open with prayer and worship, and the Word is taught with power. Come expecting the manifestation of signs, wonders, and miracles. We would love to meet you in person!",
     "kind": "text"
    },
    {
     "n": 4,
     "label": "Second paragraph",
-    "now": "Join us Sunday mornings for prayer at 9:30 AM and worship at 10:30 AM, and Wednesday evenings for Bible study at 7:00 PM.",
+    "now": "Join us Sunday mornings for prayer at 9:30 AM, worship at 10:30 AM, and Wednesday evenings for Bible study at 7:00 PM.",
     "kind": "text"
    },
    {
     "n": 5,
     "label": "Parking and entrance note",
-    "now": "[Needs your words] (where to park, which door to use)",
+    "now": "Parking is available anywhere in the front parking lot on Research Blvd, or drive around to the rear parking lot on Jollyville Road.",
     "kind": "text"
    },
    {
@@ -510,7 +510,7 @@
    {
     "n": 15,
     "label": "Box words: Meaningful Worship",
-    "now": "Experience God's presence through worship.",
+    "now": "Experience praise and worship that will usher you into God\u2019s presence!",
     "kind": "text"
    },
    {
@@ -552,7 +552,7 @@
    {
     "n": 22,
     "label": "Line under the headline",
-    "now": "Come as you are \u2014 there\u2019s a place for you.",
+    "now": "A place for real people, real faith, real impact.",
     "kind": "text"
    }
   ],
@@ -580,7 +580,7 @@
    {
     "n": 3,
     "label": "Text under the headline",
-    "now": "Discover the many ways to grow, serve, and make a difference at The Abiding Glory Tabernacle.",
+    "now": "Discover the many ways to grow, serve, and make a difference at TAGT.",
     "kind": "text"
    },
    {
@@ -628,7 +628,7 @@
    {
     "n": 11,
     "label": "Box paragraph (left)",
-    "now": "Prayer on Sunday mornings at TAGT is a time of intercession, warfare, worship, and the manifested presence of God \u2014 voices praying, worshipping, and exalting the Lord together. Join us every Sunday at 9:30 AM and pray with us.",
+    "now": "Prayer on Sunday mornings at TAGT is a time of intercession, warfare, worship, and the manifested presence of God \u2014 voices praying, worshipping, and exalting the Lord together. Join us every Sunday at 9:30 AM as we seek the face of God and intercede for our nation, community, families, etc.",
     "kind": "text"
    },
    {
@@ -652,7 +652,7 @@
    {
     "n": 15,
     "label": "Box paragraph (right)",
-    "now": "Grow deeper in the Word with us every Wednesday evening at 7:00 PM. Bring your Bible, bring your questions, and bring a friend.",
+    "now": "Grow deeper in the Word with us every Wednesday evening at 7:00 PM. Bring your Bible, bring a friend and come explore the depth of the Word.",
     "kind": "text"
    },
    {
@@ -692,7 +692,7 @@
    {
     "n": 3,
     "label": "Text under the headline",
-    "now": "Experience powerful worship, biblical teaching, and a community of believers \u2014 wherever you are.",
+    "now": "Experience revelatory biblical teaching that will challenge you to dig deeper into the word of God.",
     "kind": "text"
    },
    {
@@ -1170,7 +1170,7 @@
    {
     "n": 5,
     "label": "Full description",
-    "now": "Prayer on Sunday mornings at TAGT is a time of intercession, warfare, worship, and the manifested presence of God \u2014 voices praying, worshipping, and exalting the Lord together. Join us every Sunday at 9:30 AM and pray with us.",
+    "now": "Prayer on Sunday mornings at TAGT is a time of intercession, warfare, worship, and the manifested presence of God \u2014 voices praying, worshipping, and exalting the Lord together. Join us every Sunday at 9:30 AM as we seek the face of God and intercede for our nation, community, families, etc.",
     "kind": "text"
    },
    {
@@ -1230,7 +1230,7 @@
    {
     "n": 5,
     "label": "Full description",
-    "now": "Grow deeper in the Word with us every Wednesday evening at 7:00 PM. Bring your Bible, bring your questions, and bring a friend.",
+    "now": "Grow deeper in the Word with us every Wednesday evening at 7:00 PM. Bring your Bible, bring a friend and come explore the depth of the Word.",
     "kind": "text"
    },
    {
@@ -1284,7 +1284,7 @@
    {
     "n": 5,
     "label": "Full description",
-    "now": "[Needs your words] (what this ministry is and who it is for)",
+    "now": "Sisters growing in faith, being strengthened through the Word of God, finding encouragement and sowing into one another. We also create opportunities for fellowship, fun, and rest.",
     "kind": "text"
    },
    {
@@ -1338,7 +1338,7 @@
    {
     "n": 5,
     "label": "Full description",
-    "now": "[Needs your words] (what this ministry is and who it is for)",
+    "now": "Men created to equip one another to grow in their relationship with God and rise up as leaders in their homes and every space they occupy. These are men who sharpen one another.",
     "kind": "text"
    },
    {
@@ -1368,7 +1368,7 @@
    {
     "n": 1,
     "label": "Ministry name",
-    "now": "One Sound",
+    "now": "One Sound (Media Ministry)",
     "kind": "text"
    },
    {
@@ -1392,7 +1392,7 @@
    {
     "n": 5,
     "label": "Full description",
-    "now": "[Needs your words] (what the sound and media team does and how to join)",
+    "now": "Creates an atmosphere where people can hear the Word of God, worship freely, and participate in the service without sound interruptions. They get the message out on all social media sites, capture pictures, and partners closely with the Pastor and One Accord.",
     "kind": "text"
    },
    {
@@ -1422,7 +1422,7 @@
    {
     "n": 1,
     "label": "Ministry name",
-    "now": "One Accord",
+    "now": "One Accord (Praise and Worship Team)",
     "kind": "text"
    },
    {
@@ -1446,7 +1446,7 @@
    {
     "n": 5,
     "label": "Full description",
-    "now": "[Needs your words] (what the worship team does and how to join)",
+    "now": "Leads the congregation into the presence of God through the ministry of song.",
     "kind": "text"
    },
    {
@@ -1603,6 +1603,60 @@
     "n": 13,
     "label": "Button in that message",
     "now": "Go to Our Giving Page",
+    "kind": "text"
+   }
+  ]
+ },
+ {
+  "slug": "21-ministry-dance",
+  "title": "Ministry: Worship In The Spirit Dance Ministry",
+  "rows": [
+   {
+    "n": 1,
+    "label": "Ministry name",
+    "now": "Worship In The Spirit Dance Ministry",
+    "kind": "text"
+   },
+   {
+    "n": 2,
+    "label": "Short line under the name",
+    "now": "[Needs your words] (one short line)",
+    "kind": "text"
+   },
+   {
+    "n": 3,
+    "label": "When it meets",
+    "now": "[Needs your words] (rehearsal day and time)",
+    "kind": "text"
+   },
+   {
+    "n": 4,
+    "label": "Who leads it",
+    "now": "[Needs your words] (leader names)",
+    "kind": "text"
+   },
+   {
+    "n": 5,
+    "label": "Full description",
+    "now": "Release the Glory of God through the dance. Dance is not performance; it is an expression of worship and a ministry unto the Lord.",
+    "kind": "text"
+   },
+   {
+    "n": 6,
+    "label": "Big picture at the top of the page",
+    "now": "The dance ministry ministering in worship",
+    "kind": "photo"
+   },
+   {
+    "n": 7,
+    "label": "Heading above the sign-up form",
+    "now": "Get Involved",
+    "kind": "text"
+   },
+   {
+    "n": 8,
+    "label": "Form button",
+    "now": "Send",
     "kind": "text"
    }
   ]

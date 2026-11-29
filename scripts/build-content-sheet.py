@@ -42,6 +42,7 @@ PAGES = {
     "16-ministry-men": ("Ministry: Men of Glory", "The Men of Glory page."),
     "17-ministry-one-sound": ("Ministry: One Sound", "The One Sound (sound and media team) page."),
     "18-ministry-one-accord": ("Ministry: One Accord", "The One Accord (worship team) page."),
+    "21-ministry-dance": ("Ministry: Worship In The Spirit Dance Ministry", "The Worship In The Spirit Dance Ministry page."),
     "19-event-page": ("Event page", "Every event has its own page. This section holds the words that are the same on every event page. The event's name, day, and time come from the \u201cEvery page\u201d section. The picture shows the Worship Service page."),
     "20-give-online": ("Give Online (giving form)", "The online giving form. Tell us if the list of funds or the how-often choices should change."),
 }

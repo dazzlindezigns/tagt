@@ -14,10 +14,13 @@ export const MINISTRIES = [
   { slug: "men-of-glory", section: "16-ministry-men" },
   { slug: "one-sound", section: "17-ministry-one-sound" },
   { slug: "one-accord", section: "18-ministry-one-accord" },
+  { slug: "worship-dance", section: "21-ministry-dance" },
 ] as const;
 
 export type Ministry = (typeof MINISTRIES)[number];
 
 export const ministryName = (m: Ministry) => text(m.section, 1);
 export const ministryLine = (m: Ministry) => (isMissing(m.section, 2) ? "" : text(m.section, 2));
+/** For cards: the short line, or the full description when there's no short line yet. */
+export const ministrySummary = (m: Ministry) => ministryLine(m) || (isMissing(m.section, 5) ? "" : text(m.section, 5));
 export const findMinistry = (slug: string) => MINISTRIES.find((m) => m.slug === slug);

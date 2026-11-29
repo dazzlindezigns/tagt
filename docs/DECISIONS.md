@@ -65,6 +65,15 @@ Recurring givers already have to re-enroll once (ShelbyNext → new system). If 
 - The archive group names (Recent Messages, Bible Study, Special Services, Series) show as labels. They become working filters once messages are grouped in the admin.
 - **Possible giving link:** the video descriptions say "Link to give: https://tinyurl.com/39k42x94", which goes to a ministryforms.net (ShelbyNext) form. Waiting for Dani to confirm it's the giving page before it's used.
 
+## Content sheet import, Nov 29
+
+- Applied all 20 team entries from the Google Doc (no comments, no photos yet).
+- Ministries #16 listed several ministries with descriptions. Each description went to that ministry's own page (Full description, #5). On the Ministries page, cards show the description when there's no short line yet.
+- Took the team's names for two ministries: "One Accord (Praise and Worship Team)" and "One Sound (Media Ministry)".
+- Added a page for the new **Worship In The Spirit Dance Ministry** (`/ministries/worship-dance`, sheet section `21-ministry-dance`).
+- The team edited the Sunday Prayer and Bible Study boxes on the Ministries page. The same paragraphs on those two ministry pages were updated to match.
+- Not done, needs Dani: "Sons and Daughters of Glory" and "Carriers of Glory" were listed without descriptions. They already appear on the Youth page.
+
 ## Content sheet Google Doc
 
 - Lives at the link Dani gave (same link for every update). Updated in place, never replaced.

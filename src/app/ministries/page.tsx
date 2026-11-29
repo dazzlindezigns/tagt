@@ -6,7 +6,7 @@ import { ButtonLink } from "@/components/Button";
 import Link from "next/link";
 import { Icon } from "@/components/Icons";
 import { text } from "@/lib/content";
-import { MINISTRIES, ministryLine, ministryName } from "@/lib/ministries";
+import { MINISTRIES, ministryName, ministrySummary } from "@/lib/ministries";
 
 /** Ministries without a big box above get a smaller card here. */
 const MORE = MINISTRIES.filter((m) => !["youth", "prayer", "bible-study"].includes(m.slug));
@@ -57,11 +57,11 @@ export default function Ministries() {
             </article>
           ))}
         </div>
-        <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {MORE.map((x) => (
             <li key={x.slug} className="relative flex flex-col gap-2 rounded-2xl border border-cream-line bg-cream-card p-6 transition has-[a:hover]:border-gold">
               <h3 className="font-serif text-xl font-semibold text-purple-800">{ministryName(x)}</h3>
-              {ministryLine(x) && <p className="text-sm text-sub">{ministryLine(x)}</p>}
+              {ministrySummary(x) && <p className="line-clamp-4 text-sm text-sub">{ministrySummary(x)}</p>}
               <Link href={`/ministries/${x.slug}`} className="mt-auto inline-flex items-center gap-1.5 pt-2 text-sm font-semibold text-purple-800 after:absolute after:inset-0 hover:underline">
                 {text(P, 17)} <Icon name="arrow" className="h-4 w-4" />
               </Link>
