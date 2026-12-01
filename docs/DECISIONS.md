@@ -11,7 +11,8 @@ This replaces the app plan and answers Q1, Q2, Q3, and Q8 below.
 - **Events:** our Events page and event pages are the view; Shelby's public calendar is the engine. `src/lib/shelby.ts` reads Shelby's public JSON feed (the same one Shelby's own calendar embed uses) every 15 minutes. Weekly services still come from the content sheet, since they aren't in Shelby. Each Shelby event gets `/events/<title>-<event id>`, with its dates, description, picture, Shelby's add-to-calendar file, and its Shelby sign-up form when the event has one. If Shelby can't be reached, the pages still load with the services.
 - **Forms:** Plan Your Visit, Prayer Requests, and every ministry Get Involved form are emailed to info@tagtministry.org (`FORMS_EMAIL_TO` to change). Ministry emails name the ministry in the subject and body. Nothing is stored on the site. If sending fails, the person sees a message, keeps what they typed, and is given the church email.
 - **Email service:** none is connected yet. `src/lib/mail.ts` supports Gmail (an app password from a Google Workspace account) or Resend. Until one is set in Vercel, forms show the "didn't go through" message. See RUNBOOK, "Forms".
-- **Address:** the mail-in giving line uses Suite A-102.
+- **Address:** Suite A-102 is on the mail-in giving line, the footer, and Visit Us. Maps search without the suite so they find the building.
+- **Prayer privacy option:** "Share on the prayer wall" became "Share with the church family" (there's no prayer wall without the app). Privacy and terms match.
 
 ## Open questions (need Dani)
 

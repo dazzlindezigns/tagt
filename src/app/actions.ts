@@ -55,7 +55,7 @@ export async function submitPrayer(_: FormState, form: FormData): Promise<FormSt
     visibility: ["pastors", "team", "wall"].includes(visibility) ? visibility : "pastors",
   };
   if (!data.request) return { error: "Please write your prayer request.", values: data };
-  const WHO: Record<string, string> = { pastors: "Pastors only", team: "Prayer team", wall: "OK to share with the church" };
+  const WHO: Record<string, string> = { pastors: "Pastors only", team: "Prayer team", wall: "Share with the church family" };
   const who = WHO[data.visibility] ?? WHO.pastors;
   // Prayer text is sensitive: it goes in the email only, never in the server logs.
   const sent = await sendFormEmail({

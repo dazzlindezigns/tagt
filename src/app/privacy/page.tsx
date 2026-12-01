@@ -60,7 +60,7 @@ export default function Privacy() {
         <li><strong>Pastors only:</strong> seen only by our pastors.</li>
         <li><strong>Prayer team:</strong> seen by our pastors and our prayer team.</li>
         <li>
-          <strong>Prayer wall:</strong> your request may be shared with our church family for prayer, with your first name only.
+          <strong>Share with the church family:</strong> your request may be shared with our church family for prayer, with your first name only.
           You can ask us to stop sharing it at any time.
         </li>
       </ul>

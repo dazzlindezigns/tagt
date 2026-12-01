@@ -22,12 +22,15 @@ export function address() {
   return { street, cityLine, oneLine: [street, cityLine].filter(Boolean).join(", ") };
 }
 
+/** Maps find the building, not the suite, so the suite is left out of map searches. */
+const mapsQuery = () => address().oneLine.replace(/,?\s*(suite|ste\.?|#)\s*[\w-]+/i, "");
+
 export function mapsLink() {
-  return `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(address().oneLine)}`;
+  return `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(mapsQuery())}`;
 }
 
 export function mapsEmbed() {
-  return `https://maps.google.com/maps?q=${encodeURIComponent(address().oneLine)}&z=15&output=embed`;
+  return `https://maps.google.com/maps?q=${encodeURIComponent(mapsQuery())}&z=15&output=embed`;
 }
 
 /** Turns "facebook.com/x" into a full https link. */

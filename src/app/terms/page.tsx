@@ -33,7 +33,7 @@ export default function Terms() {
 
       <h2>What you send us</h2>
       <p>
-        When you send us a form, please make sure the information is accurate. If you share a prayer request on our prayer wall,
+        When you send us a form, please make sure the information is accurate. If you choose to share a prayer request with the church family,
         you give us permission to show it on our website. We may edit or remove anything posted on our website at any time.
       </p>
 

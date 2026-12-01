@@ -144,7 +144,7 @@
    {
     "n": 24,
     "label": "Footer: street address",
-    "now": "12636 Research Blvd",
+    "now": "12636 Research Blvd, Suite A-102",
     "kind": "text"
    },
    {
@@ -479,7 +479,7 @@
    {
     "n": 9,
     "label": "Address words",
-    "now": "12636 Research Blvd, Austin, TX 78759",
+    "now": "12636 Research Blvd, Suite A-102, Austin, TX 78759",
     "kind": "text"
    },
    {
@@ -893,7 +893,7 @@
    {
     "n": 9,
     "label": "Question about who can see it",
-    "now": "Who may see this request?  \u25cb Pastors only   \u25cb Prayer team   \u25cb Share on the prayer wall",
+    "now": "Who may see this request?  \u25cb Pastors only   \u25cb Prayer team   \u25cb Share with the church family",
     "kind": "text"
    },
    {
