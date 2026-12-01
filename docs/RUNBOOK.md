@@ -35,7 +35,7 @@ The script also checks that the numbers on each page match `content/sheet-seed.j
 ## How page copy works
 
 - Every editable spot renders through `<T page n>` or `<Photo page n>` (`src/components/Sheet.tsx`). The page section and number are the same as the content sheet's.
-- Copy currently comes from `content/sheet-seed.json`. When Supabase is connected, `site_content` rows override it by the same page + number.
+- Copy comes from `content/sheet-seed.json`, which is updated from the content sheet Google Doc.
 - Rows marked `[Needs your words]` are hidden on the live site. They only show (yellow) in the sheet pictures.
 
 ## Importing the team's changes from the content sheet
@@ -57,8 +57,23 @@ These notes are kept here, not in the Google Doc. Dani asked for the team sheet 
 
 ## Forms
 
-`/visit` and `/prayer` forms validate and show a thank-you page, but **nothing is stored or emailed yet**. Submissions are only logged on the server (prayer request text is never logged). Don't point the live domain at this site until the forms are connected to Supabase + email (Phase 1, step 7).
+Plan Your Visit, Prayer Requests, and ministry Get Involved forms are emailed to info@tagtministry.org (`src/lib/mail.ts`). Nothing is stored on the site. Giving and event sign-ups are Shelby Next forms and go straight to Shelby.
+
+Turn email on in Vercel → Settings → Environment Variables (Production), then redeploy. Pick one:
+
+- **Gmail (no DNS changes).** In the Google account that will send (for example info@ or a website@ account): turn on 2-Step Verification, then create an app password at myaccount.google.com/apppasswords. Set `SMTP_USER` to that address and `SMTP_PASS` to the 16-letter app password. If the Workspace admin has turned app passwords off, use Resend.
+- **Resend.** Verify tagtministry.org in Resend (it gives DNS records to add), then set `RESEND_API_KEY` and `MAIL_FROM` (for example `TAGT Website <website@tagtministry.org>`).
+
+Optional: `FORMS_EMAIL_TO` sends to a different address. Test by sending one prayer request and one ministry form after deploying.
+
+Until email is set up, the forms tell people their message didn't go through and show the church email, so nothing is silently lost.
+
+## Shelby Next
+
+- Giving form ID and calendar ID: `shelby` in `src/lib/site.ts` (both public, copied from Shelby's embed codes).
+- Events: add, edit, or cancel them in Shelby. The site picks up changes within 15 minutes. To put a sign-up form on an event, attach a form to the event in Shelby.
+- If the Events page shows only the weekly services, Shelby's feed couldn't be reached. The server log says `[shelby] calendar unavailable`.
 
 ## Not done yet
 
-Deploy (needs the Vercel project), backups and restore test, key rotation. Steps go here as each is set up.
+Email service for the forms (see Forms). Pointing tagtministry.org at Vercel when the church is ready to switch.

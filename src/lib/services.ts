@@ -24,8 +24,9 @@ export type Occurrence = {
   title: string;
   time: string;
   line: string;
-  kind: Service["key"];
+  kind: Service["key"] | "event";
   slug: string;
+  signup?: boolean; // a church event with a Shelby sign-up form
 };
 
 /** Today's date in Austin as YYYY-MM-DD. */
@@ -39,7 +40,7 @@ function addDays(iso: string, days: number) {
   return d.toISOString().slice(0, 10);
 }
 
-/** Weekly services between two dates (inclusive). Phase 1 adds admin-published events from the `events` table. */
+/** Weekly services between two dates (inclusive). Church events come from Shelby Next (src/lib/shelby.ts). */
 export function occurrences(fromIso: string, toIso: string): Occurrence[] {
   const out: Occurrence[] = [];
   for (let d = fromIso; d <= toIso; d = addDays(d, 1)) {

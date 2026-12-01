@@ -41,7 +41,7 @@ export default function Terms() {
       <ul>
         <li>Gifts to {NAME} are voluntary and are generally not refundable.</li>
         <li>If you made a mistake, such as the wrong amount or a duplicate gift, please contact us as soon as possible and we will work with you to correct it.</li>
-        <li>Online gifts are processed by a third-party payment processor. Your card or bank details go directly to them and are never stored on our website.</li>
+        <li>Online gifts are made through Shelby Next, our church management system, and its payment processor. Your card or bank details go directly to them and are never stored on our website.</li>
         <li>Gifts are tax-deductible to the extent allowed by law. We send receipts and year-end giving statements. No goods or services are provided in exchange for gifts unless we tell you otherwise.</li>
         <li>We honor gifts given to a specific fund whenever we can. The church has final say over how all gifts are used to carry out its ministry.</li>
         <li>Payments for events (like retreats or conferences) are not gifts. Refunds for events follow the policy listed on that event&apos;s page.</li>

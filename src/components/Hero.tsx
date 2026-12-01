@@ -18,7 +18,7 @@ export function Hero({
     <section className="relative isolate overflow-hidden bg-gradient-to-br from-purple-950 via-purple-950 to-purple-800 text-white">
       {photo && (
         <div className="absolute inset-y-0 right-0 -z-10 w-full md:w-[62%]">
-          <Photo page={photo.page} n={photo.n} fade="left" className="h-full w-full" />
+          <Photo page={photo.page} n={photo.n} fade="left" className="h-full w-full" sizes="(min-width: 768px) 62vw, 100vw" priority />
         </div>
       )}
       <div className="pointer-events-none absolute inset-0 -z-10 bg-gradient-to-r from-purple-950 via-purple-950/80 to-transparent md:via-purple-950/40" />

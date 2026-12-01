@@ -4,10 +4,11 @@ import { ServiceCards } from "@/components/ServiceCards";
 import { ButtonLink } from "@/components/Button";
 import { EventList } from "@/components/EventList";
 import { VideoBlock } from "@/components/VideoBlock";
-import { liveWindows, upcoming } from "@/lib/services";
+import { liveWindows } from "@/lib/services";
+import { eventsPageData } from "@/lib/calendar";
 import { recentVideos } from "@/lib/youtube";
 import { site } from "@/lib/site";
-import { text } from "@/lib/content";
+import { sheetAttrs, text } from "@/lib/content";
 import { IconCard } from "@/components/IconCard";
 import { ABOUT_PAGES } from "@/lib/about";
 
@@ -15,7 +16,7 @@ const P = "1-home" as const;
 export const revalidate = 900;
 
 export default async function Home() {
-  const videos = await recentVideos();
+  const [videos, cal] = await Promise.all([recentVideos(), eventsPageData()]);
   return (
     <>
       <Hero photo={{ page: P, n: 6 }} tall overlap>
@@ -51,7 +52,7 @@ export default async function Home() {
         </div>
         <div className="flex min-w-0 flex-col gap-5">
           <T page={P} n={8} as="h2" className="h-section" />
-          <EventList items={upcoming(3)} />
+          <EventList items={cal.list.slice(0, 3)} signupLabel={text("6-events", 7)} signupAttrs={sheetAttrs("6-events", 7)} />
           <ButtonLink href="/events" variant="outline" className="self-start">
             {text("0-every-page", 5)}
           </ButtonLink>

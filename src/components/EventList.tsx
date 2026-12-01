@@ -11,7 +11,15 @@ function parts(iso: string) {
   };
 }
 
-export function EventList({ items }: { items: Occurrence[] }) {
+export function EventList({
+  items,
+  signupLabel,
+  signupAttrs,
+}: {
+  items: Occurrence[];
+  signupLabel: string;
+  signupAttrs: Record<string, string | number>;
+}) {
   return (
     <ul className="flex flex-col gap-3">
       {items.map((e) => {
@@ -31,7 +39,12 @@ export function EventList({ items }: { items: Occurrence[] }) {
               <p className="text-sm text-sub">
                 {p.weekday} · {e.time}
               </p>
-              <p className="text-sm text-sub">{e.line}</p>
+              {e.line && <p className="line-clamp-2 text-sm text-sub">{e.line}</p>}
+              {e.signup && (
+                <span {...signupAttrs} className="mt-1.5 inline-block rounded-full bg-gold/25 px-2.5 py-0.5 text-xs font-semibold text-gold-ink">
+                  {signupLabel}
+                </span>
+              )}
             </div>
             <Icon name="chevR" className="hidden h-5 w-5 text-sub sm:block" />
           </li>

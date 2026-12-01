@@ -29,7 +29,7 @@ PAGES = {
     "3-visit-us": ("Visit Us", "Everything a first-time guest needs: service times, directions, what to expect, and a form to tell us they're coming."),
     "4-ministries": ("Ministries", "Our ministries and when they meet."),
     "5-teachings": ("Teachings", "Where people watch the live service and past messages."),
-    "6-events": ("Events", "The church calendar and what's coming up."),
+    "6-events": ("Events", "The church calendar and what's coming up. Weekly services come from the \u201cEvery page\u201d section. All other events come from the church's Shelby Next calendar: add or change them in Shelby and the website updates within 15 minutes."),
     "7-prayer-requests": ("Prayer Requests", "Where people send a prayer request and choose who can see it."),
     "8-give": ("Give", "Ways to give, and how to reach the church."),
     "9-our-beliefs": ("About: Our Beliefs", "The full Our Beliefs page. The title and short line at the top come from the About section (#10 and #11), so change them there."),
@@ -45,8 +45,8 @@ PAGES = {
     "21-ministry-dance": ("Ministry: Worship In The Spirit Dance Ministry", "The Worship In The Spirit Dance Ministry page."),
     "22-ministry-sons-daughters": ("Ministry: Sons and Daughters of Glory", "The Sons and Daughters of Glory page (part of the Youth Ministry)."),
     "23-ministry-carriers": ("Ministry: Carriers of Glory", "The Carriers of Glory page (part of the Youth Ministry)."),
-    "19-event-page": ("Event page", "Every event has its own page. This section holds the words that are the same on every event page. The event's name, day, and time come from the \u201cEvery page\u201d section. The picture shows the Worship Service page."),
-    "20-give-online": ("Give Online (giving form)", "The online giving form. Tell us if the list of funds or the how-often choices should change."),
+    "19-event-page": ("Event page", "Every event has its own page. This section holds the words that are the same on every event page. For weekly services, the name, day, and time come from the \u201cEvery page\u201d section. For every other event, the name, dates, times, description, picture, and sign-up form come from Shelby Next. The picture shows the Worship Service page."),
+    "20-give-online": ("Give Online (giving form)", "The Give Online page. The giving form itself is the church's Shelby Next form: change funds and options in Shelby."),
 }
 
 seed = {p["slug"]: {r["n"]: r for r in p["rows"]} for p in json.loads((ROOT / "content/sheet-seed.json").read_text())}

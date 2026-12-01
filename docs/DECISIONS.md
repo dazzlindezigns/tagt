@@ -2,7 +2,20 @@
 
 Rule we're working from: **the mockup wins on layout and visual design. The content sheet (`/content/sheet-seed.json`) wins on wording and real details.**
 
+## No app; Shelby Next runs giving, events, and sign-ups (Dani, Dec 1)
+
+This replaces the app plan and answers Q1, Q2, Q3, and Q8 below.
+
+- **No member app or admin.** The website is the product. No Supabase, no Stripe, no ledger.
+- **Giving:** `/give/online` keeps our header and embeds the church's Shelby Next giving form (form `e742b3b2-…`, in `src/lib/site.ts`). Card details go to Shelby, never through our site. Funds and options are changed in Shelby. The Give Online sheet section keeps rows 1–3 only. Rows 4–13 (our old form) are retired, and their numbers are not reused.
+- **Events:** our Events page and event pages are the view; Shelby's public calendar is the engine. `src/lib/shelby.ts` reads Shelby's public JSON feed (the same one Shelby's own calendar embed uses) every 15 minutes. Weekly services still come from the content sheet, since they aren't in Shelby. Each Shelby event gets `/events/<title>-<event id>`, with its dates, description, picture, Shelby's add-to-calendar file, and its Shelby sign-up form when the event has one. If Shelby can't be reached, the pages still load with the services.
+- **Forms:** Plan Your Visit, Prayer Requests, and every ministry Get Involved form are emailed to info@tagtministry.org (`FORMS_EMAIL_TO` to change). Ministry emails name the ministry in the subject and body. Nothing is stored on the site. If sending fails, the person sees a message, keeps what they typed, and is given the church email.
+- **Email service:** none is connected yet. `src/lib/mail.ts` supports Gmail (an app password from a Google Workspace account) or Resend. Until one is set in Vercel, forms show the "didn't go through" message. See RUNBOOK, "Forms".
+- **Address:** the mail-in giving line uses Suite A-102.
+
 ## Open questions (need Dani)
+
+Q1, Q2, Q3, and Q8 were answered Dec 1 (see the section above).
 
 **Q1. Giving path. Blocks the Give page and the Dec 28 deadline.**
 Recurring givers already have to re-enroll once (ShelbyNext → new system). If we launch on Zeffy in January and then move to Stripe-native in Phase 2, they re-enroll a **second** time within weeks. That's how people quietly stop giving. So pick one and stay on it:

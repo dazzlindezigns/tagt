@@ -27,7 +27,12 @@ for (const { slug, path } of SHEET_PAGES) {
   await page.evaluate(() => document.documentElement.classList.add("sheet-mode"));
   await page.evaluate(() => document.fonts.ready);
   // Sticky header would repeat over content in a full-page shot.
-  await page.addStyleTag({ content: "header{position:relative!important} iframe{visibility:hidden}" });
+  await page.addStyleTag({ content: "header{position:relative!important} iframe:not(#mb-formbuilder-container){visibility:hidden}" });
+  // Shelby Next forms (giving, event sign-ups) load a moment later; show them in the picture.
+  if (await page.locator("#mb-formbuilder-container").count()) {
+    await page.waitForFunction(() => parseInt(document.querySelector("#mb-formbuilder-container")?.style.height || "0") > 300, null, { timeout: 15000 }).catch(() => {});
+    await page.waitForTimeout(2500);
+  }
   // The "Every page" picture shows the Ministries drop-down open, so its first item gets a number too.
   if (slug === "0-every-page") {
     await page.click('button[aria-controls="menu-ministries"]');

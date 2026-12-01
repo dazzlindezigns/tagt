@@ -1,12 +1,16 @@
 "use server";
 
 import { redirect } from "next/navigation";
+import { sendFormEmail } from "@/lib/mail";
+import { findMinistry, ministryName } from "@/lib/ministries";
+import { text } from "@/lib/content";
 
 /**
- * Form handlers. Until Supabase is connected (Phase 1, step 7), submissions are
- * validated and logged on the server only. Nothing is stored or emailed yet, so
- * these forms must not go live before that step. See docs/RUNBOOK.md.
+ * Form handlers. Each submission is emailed to the church (src/lib/mail.ts); nothing is stored
+ * on the website. Giving and event sign-ups are Shelby Next forms, not these.
  */
+const notSent = () =>
+  `Sorry, that didn't go through. Please try again, or email us at ${text("0-every-page", 26) || "info@tagtministry.org"}.`;
 const clean = (v: FormDataEntryValue | null, max = 2000) => String(v ?? "").trim().slice(0, max);
 
 /** On an error the form re-renders with what the person typed, so nothing is lost. */
@@ -24,7 +28,20 @@ export async function submitVisit(_: FormState, form: FormData): Promise<FormSta
   };
   if (!data.name) return { error: "Please tell us your name.", values: data };
   if (!data.email && !data.phone) return { error: "Please add an email or phone number so we can say hello.", values: data };
-  console.info("[visit form, not stored yet]", { ...data, at: new Date().toISOString() });
+  const sent = await sendFormEmail({
+    subject: `Plan Your Visit: ${data.name}`,
+    replyTo: data.email,
+    fields: [
+      ["Form", "Plan Your Visit"],
+      ["Name", data.name],
+      ["Email", data.email],
+      ["Phone", data.phone],
+      ["Service", data.service],
+      ["Guests", data.guests],
+      ["Note", data.note],
+    ],
+  });
+  if (!sent) return { error: notSent(), values: data };
   redirect("/visit/thanks");
 }
 
@@ -38,8 +55,21 @@ export async function submitPrayer(_: FormState, form: FormData): Promise<FormSt
     visibility: ["pastors", "team", "wall"].includes(visibility) ? visibility : "pastors",
   };
   if (!data.request) return { error: "Please write your prayer request.", values: data };
-  // Prayer text is sensitive: never log the request body.
-  console.info("[prayer form, not stored yet]", { visibility: data.visibility, at: new Date().toISOString() });
+  const WHO: Record<string, string> = { pastors: "Pastors only", team: "Prayer team", wall: "OK to share with the church" };
+  const who = WHO[data.visibility] ?? WHO.pastors;
+  // Prayer text is sensitive: it goes in the email only, never in the server logs.
+  const sent = await sendFormEmail({
+    subject: `Prayer Request (${who})${data.name ? `: ${data.name}` : ""}`,
+    replyTo: data.contact,
+    fields: [
+      ["Form", "Prayer Request"],
+      ["Who may see this request", who],
+      ["Name", data.name],
+      ["Email or phone", data.contact],
+      ["Prayer request", data.request],
+    ],
+  });
+  if (!sent) return { error: notSent(), values: data };
   redirect("/prayer/thanks");
 }
 
@@ -55,42 +85,20 @@ export async function submitMinistry(_: FormState, form: FormData): Promise<Form
   };
   if (!data.name) return { error: "Please tell us your name.", values: data };
   if (!data.email && !data.phone) return { error: "Please add an email or phone number so the leaders can reach you.", values: data };
-  console.info("[ministry form, not stored yet]", { ministry: data.ministry, at: new Date().toISOString() });
-  redirect(`/ministries/thanks?m=${encodeURIComponent(ministry)}`);
-}
-
-export type GiveState = FormState & { notConnected?: boolean };
-
-export async function submitGift(_: GiveState, form: FormData): Promise<GiveState> {
-  const { list } = await import("@/lib/content");
-  const { startCheckout } = await import("@/lib/giving");
-  const funds = list("20-give-online", 6);
-  const frequencies = list("20-give-online", 8);
-  const raw = clean(form.get("amount"), 12).replace(/[$,\s]/g, "");
-  const amount = Number(raw);
-  const values = {
-    amount: raw,
-    fund: clean(form.get("fund"), 80),
-    frequency: clean(form.get("frequency"), 40),
-    coverFee: form.get("coverFee") ? "on" : "",
-    name: clean(form.get("name"), 120),
-    email: clean(form.get("email"), 200),
-  };
-  if (!Number.isFinite(amount) || amount < 1) return { error: "Please enter an amount of at least $1.", values };
-  if (amount > 25000) return { error: "For gifts over $25,000, please contact the church office.", values };
-  if (!funds.includes(values.fund)) return { error: "Please choose where your gift goes.", values };
-  if (!frequencies.includes(values.frequency)) return { error: "Please choose how often to give.", values };
-  if (!values.name) return { error: "Please tell us your name for your giving receipt.", values };
-  if (!/^\S+@\S+\.\S+$/.test(values.email)) return { error: "Please enter an email for your receipt.", values };
-
-  const url = await startCheckout({
-    amountCents: Math.round(amount * 100),
-    fund: values.fund,
-    frequency: values.frequency,
-    coverFee: !!values.coverFee,
-    name: values.name,
-    email: values.email,
+  const m = findMinistry(data.ministry);
+  const name = m ? ministryName(m) : "Ministries (general)";
+  const sent = await sendFormEmail({
+    subject: `Get Involved: ${name} (${data.name})`,
+    replyTo: data.email,
+    fields: [
+      ["Form", "Get Involved"],
+      ["Ministry", name],
+      ["Name", data.name],
+      ["Email", data.email],
+      ["Phone", data.phone],
+      ["Note", data.note],
+    ],
   });
-  if (!url) return { notConnected: true, values };
-  redirect(url);
+  if (!sent) return { error: notSent(), values: data };
+  redirect(`/ministries/thanks?m=${encodeURIComponent(ministry)}`);
 }

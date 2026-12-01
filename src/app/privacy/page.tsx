@@ -22,9 +22,17 @@ export default function Privacy() {
       <ul>
         <li><strong>Plan your visit:</strong> your name, email, phone number, how many people are coming, and anything you tell us about your visit.</li>
         <li><strong>Prayer requests:</strong> your name, an email or phone number if you give one, your request, and who you want to be able to see it.</li>
-        <li><strong>Ministry and event sign-ups:</strong> your name, contact details, and anything you add for the leaders.</li>
-        <li><strong>Giving:</strong> your name, email, the amount, the fund, and how often you give. Your card or bank details go directly to our payment processor on their secure page. They never pass through or stay on our website.</li>
+        <li><strong>Ministry sign-ups:</strong> your name, contact details, which ministry you are interested in, and anything you add for the leaders.</li>
+        <li>
+          <strong>Giving and event sign-ups:</strong> these forms are provided by Shelby Next, our church management system, and
+          what you enter goes directly to Shelby Next. Your card or bank details go to their secure payment form and never pass
+          through or stay on our website.
+        </li>
       </ul>
+      <p>
+        The plan-your-visit, prayer request, and ministry forms are sent to our church office by email. The website itself
+        does not keep a copy.
+      </p>
 
       <h2>Information collected automatically</h2>
       <p>
@@ -52,15 +60,16 @@ export default function Privacy() {
         <li><strong>Pastors only:</strong> seen only by our pastors.</li>
         <li><strong>Prayer team:</strong> seen by our pastors and our prayer team.</li>
         <li>
-          <strong>Prayer wall:</strong> your request may be shown on our website with your first name only. You can ask us to take
-          it down at any time.
+          <strong>Prayer wall:</strong> your request may be shared with our church family for prayer, with your first name only.
+          You can ask us to stop sharing it at any time.
         </li>
       </ul>
 
       <h2>How we share information</h2>
       <p>
         <strong>We never sell or rent your personal information.</strong> We share it only with companies that help us run the
-        website and our ministry, such as our website host, email service, text message service, and payment processor. They may
+        website and our ministry, such as our website host, email service, church management system (Shelby Next), text message
+        service, and payment processor. They may
         use it only to provide those services to us. We may also share information if the law requires it or to protect
         someone&apos;s safety.
       </p>

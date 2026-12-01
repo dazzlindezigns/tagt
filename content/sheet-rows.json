@@ -253,7 +253,7 @@
     "n": 6,
     "label": "Big picture at the top of the page",
     "kind": "photo",
-    "now": "Sanctuary photo (the banners and cross)"
+    "now": null
    },
    {
     "n": 7,
@@ -785,7 +785,7 @@
    },
    {
     "n": 7,
-    "label": "Sign-up button on events that need sign-ups",
+    "label": "Sign-up tag on events that take sign-ups (from Shelby)",
     "kind": "text",
     "now": "Sign Up"
    },
@@ -794,6 +794,12 @@
     "label": "Message when no events are scheduled",
     "kind": "text",
     "now": "No events are scheduled right now. Check back soon."
+   },
+   {
+    "n": 9,
+    "label": "Calendar key for church events (from Shelby)",
+    "kind": "text",
+    "now": "Church Events"
    }
   ]
  },
@@ -949,7 +955,7 @@
     "n": 14,
     "label": "Box words: In Person or By Mail",
     "kind": "text",
-    "now": "Give during any of our services, or mail a check made out to The Abiding Glory Tabernacle to 12636 Research Blvd, Austin, TX 78759."
+    "now": "Give during any of our services, or mail a check made out to The Abiding Glory Tabernacle to 12636 Research Blvd, Suite A-102, Austin, TX 78759."
    },
    {
     "n": 15,
@@ -1231,7 +1237,7 @@
     "n": 2,
     "label": "Short line under the name",
     "kind": "text",
-    "now": "Sisters growing in faith and being strengthened through the Word of God."
+    "now": "Women growing in faith and power, learning to lead with grace and wisdom."
    },
    {
     "n": 3,
@@ -1249,7 +1255,7 @@
     "n": 5,
     "label": "Full description",
     "kind": "text",
-    "now": "Sisters growing in faith, being strengthened through the Word of God, finding encouragement and sowing into one another. We also create opportunities for fellowship, fun, and rest."
+    "now": "Women growing in faith and power, learning to lead with grace and wisdom in every space they inhabit. A community of believers who intentionally create opportunities for fellowship, fun, and rest."
    },
    {
     "n": 6,
@@ -1285,7 +1291,7 @@
     "n": 2,
     "label": "Short line under the name",
     "kind": "text",
-    "now": "Men who sharpen one another and rise up as leaders in their homes."
+    "now": "Men who sharpen one another and access the glory of God."
    },
    {
     "n": 3,
@@ -1303,7 +1309,7 @@
     "n": 5,
     "label": "Full description",
     "kind": "text",
-    "now": "Men created to equip one another to grow in their relationship with God and rise up as leaders in their homes and every space they occupy. These are men who sharpen one another."
+    "now": "Men created to equip one another to grow in their relationship with God and rise up as leaders in every space they occupy. These are men who sharpen one another and access the glory of God."
    },
    {
     "n": 6,
@@ -1387,13 +1393,13 @@
     "n": 1,
     "label": "Ministry name",
     "kind": "text",
-    "now": "One Accord (Praise and Worship Team)"
+    "now": "One Accord (Praise and Worship and Orchestra Team)"
    },
    {
     "n": 2,
     "label": "Short line under the name",
     "kind": "text",
-    "now": "Our praise and worship team, leading the congregation into God’s presence through song."
+    "now": "Our praise, worship, and orchestra team, leading the congregation into God’s presence through song and instruments."
    },
    {
     "n": 3,
@@ -1411,7 +1417,7 @@
     "n": 5,
     "label": "Full description",
     "kind": "text",
-    "now": "Leads the congregation into the presence of God through the ministry of song."
+    "now": "Called to usher the congregation into the presence of God through the ministry of song and instruments."
    },
    {
     "n": 6,
@@ -1469,13 +1475,13 @@
    },
    {
     "n": 6,
-    "label": "Heading above the sign-up form (only on events that need sign-ups)",
+    "label": "Heading above the sign-up form (only on events with a Shelby sign-up form)",
     "kind": "text",
     "now": "Sign Up"
    },
    {
     "n": 7,
-    "label": "Sign-up form button",
+    "label": "Button that jumps to the sign-up form (when Shelby doesn't name it)",
     "kind": "text",
     "now": "Sign Up"
    },
@@ -1508,66 +1514,6 @@
     "label": "Text under the headline",
     "kind": "text",
     "now": "Quick, secure, and easy."
-   },
-   {
-    "n": 4,
-    "label": "Amount label",
-    "kind": "text",
-    "now": "Amount"
-   },
-   {
-    "n": 5,
-    "label": "Fund label",
-    "kind": "text",
-    "now": "Give to"
-   },
-   {
-    "n": 6,
-    "label": "Funds people can choose (separate with commas)",
-    "kind": "text",
-    "now": "Tithes Offerings Building Fund Missions Benevolence"
-   },
-   {
-    "n": 7,
-    "label": "How-often label",
-    "kind": "text",
-    "now": "How often?"
-   },
-   {
-    "n": 8,
-    "label": "How-often choices (separate with commas)",
-    "kind": "text",
-    "now": "One time Every week Every month"
-   },
-   {
-    "n": 9,
-    "label": "Processing fee checkbox",
-    "kind": "text",
-    "now": "Add a little to cover the processing fee"
-   },
-   {
-    "n": 10,
-    "label": "Gold button",
-    "kind": "text",
-    "now": "Continue to Secure Payment"
-   },
-   {
-    "n": 11,
-    "label": "Note under the button",
-    "kind": "text",
-    "now": "You’ll finish on a secure payment page. Your card number never touches our website."
-   },
-   {
-    "n": 12,
-    "label": "Message while online giving is not set up yet",
-    "kind": "text",
-    "now": "Online giving here opens January 1, 2027. Until then, please give through our current giving page."
-   },
-   {
-    "n": 13,
-    "label": "Button in that message",
-    "kind": "text",
-    "now": "Go to Our Giving Page"
    }
   ]
  },
@@ -1639,7 +1585,7 @@
     "n": 2,
     "label": "Short line under the name",
     "kind": "text",
-    "now": "Raising up a generation of young adults who will not bow or conform to the world."
+    "now": "Ages 13 to 25: raising up a generation that will not bow or conform to the world."
    },
    {
     "n": 3,
@@ -1657,7 +1603,7 @@
     "n": 5,
     "label": "Full description",
     "kind": "text",
-    "now": "Here, young adults are trained up to walk in the glory of God, with opportunities for guidance on practical living. And of course there is fun and fellowship. They are young adults!"
+    "now": "Sons and Daughters of Glory is for teens and young adults, ages 13 to 25. Here they are trained up to walk in the glory of God, with opportunities for guidance on practical living. And of course there is fun and fellowship too!"
    },
    {
     "n": 6,
