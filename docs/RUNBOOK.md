@@ -9,6 +9,11 @@ npm run dev          # http://localhost:3000
 
 Copy `.env.example` to `.env.local` and fill in what you have. Everything has a safe default when empty.
 
+## Publishing
+
+Dani's standing instruction: push every update to `main` as well as the working branch.
+Run the checks below first. Vercel deploys `main` to the shared link within a few minutes.
+
 ## Checks before every push
 
 ```bash

@@ -74,6 +74,10 @@ Recurring givers already have to re-enroll once (ShelbyNext → new system). If 
 - The team edited the Sunday Prayer and Bible Study boxes on the Ministries page. The same paragraphs on those two ministry pages were updated to match.
 - "Sons and Daughters of Glory" and "Carriers of Glory" each have a sheet section (22, 23) but no page on the site (Dani). They're in `HIDDEN_MINISTRIES` in `src/lib/ministries.ts`; move one into `MINISTRIES` when the team wants it shown.
 
+## Publishing (Dani, Dec 1)
+
+- **Always push to `main`** along with the working branch. Every update goes straight to the shared link (Vercel builds `main`). No separate "publish?" step.
+
 ## Content sheet Google Doc
 
 - Lives at the link Dani gave (same link for every update). Updated in place, never replaced.
