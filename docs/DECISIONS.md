@@ -78,6 +78,8 @@ Recurring givers already have to re-enroll once (ShelbyNext → new system). If 
 
 Dani asked Claude to fill the sheet's blanks. Claude drafted 13 rows from the team's own wording (sheet rows marked `drafted`): five ministry short lines, the Our Mission and Our Heart main text (with 1 Corinthians 2:4 and 2 Chronicles 7:14, KJV, to match the site's Mark 11:24), how to give in person or by mail, the receipts line, and the two youth ministry pages. Left blank on purpose: the statement of faith (pastors), leader names, meeting times, the Cash App name, and all photos.
 
+Same day: the team's notes in Ministries #16 describe Sons and Daughters of Glory as young adults and Carriers of Glory as children and youth. The two pages now use those descriptions instead of the shared youth wording. One Sound #5 picks up the team's reword ("Responsible for getting the message out...").
+
 ## Publishing (Dani, Dec 1)
 
 - **Always push to `main`** along with the working branch. Every update goes straight to the shared link (Vercel builds `main`). No separate "publish?" step.
