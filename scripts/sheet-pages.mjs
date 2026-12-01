@@ -22,5 +22,7 @@ export const SHEET_PAGES = [
   { slug: "19-event-page", path: "/events/sunday-worship-service" },
   { slug: "20-give-online", path: "/give/online" },
   { slug: "21-ministry-dance", path: "/ministries/worship-dance" },
+  { slug: "22-ministry-sons-daughters", path: "/ministries/sons-and-daughters-of-glory" },
+  { slug: "23-ministry-carriers", path: "/ministries/carriers-of-glory" },
 ];
 export const BASE_URL = process.env.BASE_URL || "http://localhost:3000";

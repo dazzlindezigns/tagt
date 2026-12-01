@@ -44,7 +44,18 @@ export default async function AboutSubpage({ params }: { params: Promise<{ slug:
           <p className="max-w-[30ch] font-serif text-[clamp(1.6rem,3vw,2.3rem)] font-medium leading-snug text-purple-800">{text(ABOUT, page.line)}</p>
           <div className="h-1 w-16 rounded-full bg-gold" aria-hidden="true" />
           <T page={S} n={2} as="div" className="flex max-w-[60ch] flex-col gap-4 text-left text-lg leading-relaxed text-ink/85">
-            {(w) => w.split(/\n+/).map((para, i) => <p key={i}>{para}</p>)}
+            {(w) =>
+              w.split(/\n+/).map((para, i) =>
+                // A paragraph that opens with a quotation mark is Scripture: set it as a quote.
+                para.startsWith("\u201c") ? (
+                  <blockquote key={i} className="border-l-4 border-gold pl-5 font-serif text-xl italic leading-relaxed text-purple-800">
+                    {para}
+                  </blockquote>
+                ) : (
+                  <p key={i}>{para}</p>
+                ),
+              )
+            }
           </T>
           <ButtonLink href="/visit" className="mt-2">
             <T page={S} n={3} />

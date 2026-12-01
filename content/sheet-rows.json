@@ -949,13 +949,13 @@
     "n": 14,
     "label": "Box words: In Person or By Mail",
     "kind": "text",
-    "now": "[Needs your words] (how to give at service or mail a check)"
+    "now": "Give during any of our services, or mail a check made out to The Abiding Glory Tabernacle to 12636 Research Blvd, Austin, TX 78759."
    },
    {
     "n": 15,
     "label": "Line about giving receipts",
     "kind": "text",
-    "now": "[Needs your words] (one line about receipts and year-end giving statements)"
+    "now": "You will receive a receipt for every gift, and a year-end giving statement each January for your tax records."
    },
    {
     "n": 16,
@@ -1009,7 +1009,7 @@
     "n": 2,
     "label": "Main text",
     "kind": "text",
-    "now": "[Needs your words] (the full mission statement and what it looks like at TAGT)"
+    "now": "We exist to reveal God’s glory through the truth of the Word and to train up disciples who will operate in the demonstration of the Spirit and power to reach the lost for Jesus Christ. “And my speech and my preaching was not with enticing words of man’s wisdom, but in demonstration of the Spirit and of power.” (1 Corinthians 2:4) That is what you will find at TAGT: prayer that seeks the face of God, worship that ushers you into His presence, and the Word taught with power. Come expecting the manifestation of signs, wonders, and miracles, and leave equipped to reach your family, your community, and the world."
    },
    {
     "n": 3,
@@ -1033,7 +1033,7 @@
     "n": 2,
     "label": "Main text",
     "kind": "text",
-    "now": "[Needs your words] (what makes TAGT a family, in your own words)"
+    "now": "Our heart is to love people and seek the face and heart of God in prayer. “If my people, which are called by my name, shall humble themselves, and pray, and seek my face, and turn from their wicked ways; then will I hear from heaven, and will forgive their sin, and will heal their land.” (2 Chronicles 7:14) When you walk through our doors, you will be greeted like family and welcomed with love. Every Sunday morning we gather to seek the face of God together and intercede for our nation, our community, and our families. You’re not just a visitor, you’re family."
    },
    {
     "n": 3,
@@ -1231,7 +1231,7 @@
     "n": 2,
     "label": "Short line under the name",
     "kind": "text",
-    "now": "[Needs your words] (one short line)"
+    "now": "Sisters growing in faith and being strengthened through the Word of God."
    },
    {
     "n": 3,
@@ -1285,7 +1285,7 @@
     "n": 2,
     "label": "Short line under the name",
     "kind": "text",
-    "now": "[Needs your words] (one short line)"
+    "now": "Men who sharpen one another and rise up as leaders in their homes."
    },
    {
     "n": 3,
@@ -1339,7 +1339,7 @@
     "n": 2,
     "label": "Short line under the name",
     "kind": "text",
-    "now": "[Needs your words] (one short line)"
+    "now": "Our media ministry, helping everyone hear the Word and worship freely."
    },
    {
     "n": 3,
@@ -1393,7 +1393,7 @@
     "n": 2,
     "label": "Short line under the name",
     "kind": "text",
-    "now": "[Needs your words] (one short line)"
+    "now": "Our praise and worship team, leading the congregation into God’s presence through song."
    },
    {
     "n": 3,
@@ -1585,7 +1585,7 @@
     "n": 2,
     "label": "Short line under the name",
     "kind": "text",
-    "now": "[Needs your words] (one short line)"
+    "now": "Releasing the Glory of God through the dance."
    },
    {
     "n": 3,
@@ -1610,6 +1610,114 @@
     "label": "Big picture at the top of the page",
     "kind": "photo",
     "now": "The dance ministry ministering in worship"
+   },
+   {
+    "n": 7,
+    "label": "Heading above the sign-up form",
+    "kind": "text",
+    "now": "Get Involved"
+   },
+   {
+    "n": 8,
+    "label": "Form button",
+    "kind": "text",
+    "now": "Send"
+   }
+  ]
+ },
+ {
+  "slug": "22-ministry-sons-daughters",
+  "path": "/ministries/sons-and-daughters-of-glory",
+  "rows": [
+   {
+    "n": 1,
+    "label": "Ministry name",
+    "kind": "text",
+    "now": "Sons and Daughters of Glory"
+   },
+   {
+    "n": 2,
+    "label": "Short line under the name",
+    "kind": "text",
+    "now": "Part of our Youth Ministry: Raising a Generation That Won’t Bow!"
+   },
+   {
+    "n": 3,
+    "label": "When it meets",
+    "kind": "text",
+    "now": "[Needs your words] (day and time)"
+   },
+   {
+    "n": 4,
+    "label": "Who leads it",
+    "kind": "text",
+    "now": "[Needs your words] (leader names)"
+   },
+   {
+    "n": 5,
+    "label": "Full description",
+    "kind": "text",
+    "now": "Sons and Daughters of Glory is part of our youth ministry, where the Word is taught and young people learn to serve the Lord, stand on His Word, and carry His glory into their schools, homes, and future. All children and youth are welcome!"
+   },
+   {
+    "n": 6,
+    "label": "Big picture at the top of the page",
+    "kind": "photo",
+    "now": "Sons and Daughters of Glory together"
+   },
+   {
+    "n": 7,
+    "label": "Heading above the sign-up form",
+    "kind": "text",
+    "now": "Get Involved"
+   },
+   {
+    "n": 8,
+    "label": "Form button",
+    "kind": "text",
+    "now": "Send"
+   }
+  ]
+ },
+ {
+  "slug": "23-ministry-carriers",
+  "path": "/ministries/carriers-of-glory",
+  "rows": [
+   {
+    "n": 1,
+    "label": "Ministry name",
+    "kind": "text",
+    "now": "Carriers of Glory"
+   },
+   {
+    "n": 2,
+    "label": "Short line under the name",
+    "kind": "text",
+    "now": "Part of our Youth Ministry: Raising a Generation That Won’t Bow!"
+   },
+   {
+    "n": 3,
+    "label": "When it meets",
+    "kind": "text",
+    "now": "[Needs your words] (day and time)"
+   },
+   {
+    "n": 4,
+    "label": "Who leads it",
+    "kind": "text",
+    "now": "[Needs your words] (leader names)"
+   },
+   {
+    "n": 5,
+    "label": "Full description",
+    "kind": "text",
+    "now": "Carriers of Glory is part of our youth ministry, where the Word is taught and young people learn to serve the Lord, stand on His Word, and carry His glory into their schools, homes, and future. All children and youth are welcome!"
+   },
+   {
+    "n": 6,
+    "label": "Big picture at the top of the page",
+    "kind": "photo",
+    "now": "Carriers of Glory together"
    },
    {
     "n": 7,

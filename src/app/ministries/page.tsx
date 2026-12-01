@@ -57,7 +57,7 @@ export default function Ministries() {
             </article>
           ))}
         </div>
-        <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {MORE.map((x) => (
             <li key={x.slug} className="relative flex flex-col gap-2 rounded-2xl border border-cream-line bg-cream-card p-6 transition has-[a:hover]:border-gold">
               <h3 className="font-serif text-xl font-semibold text-purple-800">{ministryName(x)}</h3>

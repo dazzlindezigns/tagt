@@ -983,14 +983,16 @@
    {
     "n": 14,
     "label": "Box words: In Person or By Mail",
-    "now": "[Needs your words] (how to give at service or mail a check)",
-    "kind": "text"
+    "now": "Give during any of our services, or mail a check made out to The Abiding Glory Tabernacle to 12636 Research Blvd, Austin, TX 78759.",
+    "kind": "text",
+    "drafted": "Claude, Dec 1 (from the team's own wording; edit in the sheet)"
    },
    {
     "n": 15,
     "label": "Line about giving receipts",
-    "now": "[Needs your words] (one line about receipts and year-end giving statements)",
-    "kind": "text"
+    "now": "You will receive a receipt for every gift, and a year-end giving statement each January for your tax records.",
+    "kind": "text",
+    "drafted": "Claude, Dec 1 (from the team's own wording; edit in the sheet)"
    },
    {
     "n": 16,
@@ -1047,8 +1049,9 @@
    {
     "n": 2,
     "label": "Main text",
-    "now": "[Needs your words] (the full mission statement and what it looks like at TAGT)",
-    "kind": "text"
+    "now": "We exist to reveal God\u2019s glory through the truth of the Word and to train up disciples who will operate in the demonstration of the Spirit and power to reach the lost for Jesus Christ.\n\u201cAnd my speech and my preaching was not with enticing words of man\u2019s wisdom, but in demonstration of the Spirit and of power.\u201d (1 Corinthians 2:4)\nThat is what you will find at TAGT: prayer that seeks the face of God, worship that ushers you into His presence, and the Word taught with power. Come expecting the manifestation of signs, wonders, and miracles, and leave equipped to reach your family, your community, and the world.",
+    "kind": "text",
+    "drafted": "Claude, Dec 1 (from the team's own wording; edit in the sheet)"
    },
    {
     "n": 3,
@@ -1071,8 +1074,9 @@
    {
     "n": 2,
     "label": "Main text",
-    "now": "[Needs your words] (what makes TAGT a family, in your own words)",
-    "kind": "text"
+    "now": "Our heart is to love people and seek the face and heart of God in prayer.\n\u201cIf my people, which are called by my name, shall humble themselves, and pray, and seek my face, and turn from their wicked ways; then will I hear from heaven, and will forgive their sin, and will heal their land.\u201d (2 Chronicles 7:14)\nWhen you walk through our doors, you will be greeted like family and welcomed with love. Every Sunday morning we gather to seek the face of God together and intercede for our nation, our community, and our families. You\u2019re not just a visitor, you\u2019re family.",
+    "kind": "text",
+    "drafted": "Claude, Dec 1 (from the team's own wording; edit in the sheet)"
    },
    {
     "n": 3,
@@ -1269,8 +1273,9 @@
    {
     "n": 2,
     "label": "Short line under the name",
-    "now": "[Needs your words] (one short line)",
-    "kind": "text"
+    "now": "Sisters growing in faith and being strengthened through the Word of God.",
+    "kind": "text",
+    "drafted": "Claude, Dec 1 (from the team's own wording; edit in the sheet)"
    },
    {
     "n": 3,
@@ -1323,8 +1328,9 @@
    {
     "n": 2,
     "label": "Short line under the name",
-    "now": "[Needs your words] (one short line)",
-    "kind": "text"
+    "now": "Men who sharpen one another and rise up as leaders in their homes.",
+    "kind": "text",
+    "drafted": "Claude, Dec 1 (from the team's own wording; edit in the sheet)"
    },
    {
     "n": 3,
@@ -1377,8 +1383,9 @@
    {
     "n": 2,
     "label": "Short line under the name",
-    "now": "[Needs your words] (one short line)",
-    "kind": "text"
+    "now": "Our media ministry, helping everyone hear the Word and worship freely.",
+    "kind": "text",
+    "drafted": "Claude, Dec 1 (from the team's own wording; edit in the sheet)"
    },
    {
     "n": 3,
@@ -1431,8 +1438,9 @@
    {
     "n": 2,
     "label": "Short line under the name",
-    "now": "[Needs your words] (one short line)",
-    "kind": "text"
+    "now": "Our praise and worship team, leading the congregation into God\u2019s presence through song.",
+    "kind": "text",
+    "drafted": "Claude, Dec 1 (from the team's own wording; edit in the sheet)"
    },
    {
     "n": 3,
@@ -1623,8 +1631,9 @@
    {
     "n": 2,
     "label": "Short line under the name",
-    "now": "[Needs your words] (one short line)",
-    "kind": "text"
+    "now": "Releasing the Glory of God through the dance.",
+    "kind": "text",
+    "drafted": "Claude, Dec 1 (from the team's own wording; edit in the sheet)"
    },
    {
     "n": 3,
@@ -1677,8 +1686,9 @@
    {
     "n": 2,
     "label": "Short line under the name",
-    "now": "[Needs your words] (one short line)",
-    "kind": "text"
+    "now": "Part of our Youth Ministry: Raising a Generation That Won\u2019t Bow!",
+    "kind": "text",
+    "drafted": "Claude, Dec 1 (from the team's own wording; edit in the sheet)"
    },
    {
     "n": 3,
@@ -1695,8 +1705,9 @@
    {
     "n": 5,
     "label": "Full description",
-    "now": "[Needs your words] (what this ministry is and who it is for)",
-    "kind": "text"
+    "now": "Sons and Daughters of Glory is part of our youth ministry, where the Word is taught and young people learn to serve the Lord, stand on His Word, and carry His glory into their schools, homes, and future. All children and youth are welcome!",
+    "kind": "text",
+    "drafted": "Claude, Dec 1 (from the team's own wording; edit in the sheet)"
    },
    {
     "n": 6,
@@ -1731,8 +1742,9 @@
    {
     "n": 2,
     "label": "Short line under the name",
-    "now": "[Needs your words] (one short line)",
-    "kind": "text"
+    "now": "Part of our Youth Ministry: Raising a Generation That Won\u2019t Bow!",
+    "kind": "text",
+    "drafted": "Claude, Dec 1 (from the team's own wording; edit in the sheet)"
    },
    {
     "n": 3,
@@ -1749,8 +1761,9 @@
    {
     "n": 5,
     "label": "Full description",
-    "now": "[Needs your words] (what this ministry is and who it is for)",
-    "kind": "text"
+    "now": "Carriers of Glory is part of our youth ministry, where the Word is taught and young people learn to serve the Lord, stand on His Word, and carry His glory into their schools, homes, and future. All children and youth are welcome!",
+    "kind": "text",
+    "drafted": "Claude, Dec 1 (from the team's own wording; edit in the sheet)"
    },
    {
     "n": 6,

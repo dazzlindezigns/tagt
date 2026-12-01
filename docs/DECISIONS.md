@@ -72,7 +72,11 @@ Recurring givers already have to re-enroll once (ShelbyNext → new system). If 
 - Took the team's names for two ministries: "One Accord (Praise and Worship Team)" and "One Sound (Media Ministry)".
 - Added a page for the new **Worship In The Spirit Dance Ministry** (`/ministries/worship-dance`, sheet section `21-ministry-dance`).
 - The team edited the Sunday Prayer and Bible Study boxes on the Ministries page. The same paragraphs on those two ministry pages were updated to match.
-- "Sons and Daughters of Glory" and "Carriers of Glory" each have a sheet section (22, 23) but no page on the site (Dani). They're in `HIDDEN_MINISTRIES` in `src/lib/ministries.ts`; move one into `MINISTRIES` when the team wants it shown.
+- "Sons and Daughters of Glory" and "Carriers of Glory" now have pages (Dani, Dec 1).
+
+## Drafted wording (Dec 1)
+
+Dani asked Claude to fill the sheet's blanks. Claude drafted 13 rows from the team's own wording (sheet rows marked `drafted`): five ministry short lines, the Our Mission and Our Heart main text (with 1 Corinthians 2:4 and 2 Chronicles 7:14, KJV, to match the site's Mark 11:24), how to give in person or by mail, the receipts line, and the two youth ministry pages. Left blank on purpose: the statement of faith (pastors), leader names, meeting times, the Cash App name, and all photos.
 
 ## Publishing (Dani, Dec 1)
 
